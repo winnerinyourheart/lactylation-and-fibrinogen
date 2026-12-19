@@ -2,7 +2,7 @@
 
 Code and derived data for the study:
 
-**"Lysine lactylation of human fibrinogen: 50 sites mapped onto the crystal structure and an interfacial charge pair disrupted by K151 modification"** (manuscript in preparation; Protein Science submission).
+**"Fifty lysine lactylation sites on human fibrinogen: K151 lactylation weakens an interfacial charge pair"** (manuscript in preparation; Protein Science submission).
 
 The study integrates: (i) curation of human lysine lactylation (Kla) sites across 57 coagulation-related genes from the Kla.APP atlas, (ii) mapping of sites onto the human fibrinogen crystal structure (PDB 3GHG), (iii) three independent 100 ns all-atom molecular dynamics trajectories per system (wild type, K151Kla, K146Kla), and (iv) an observational association study of lactate and fibrinogen in MIMIC-IV (n = 10,701) and eICU-CRD (n = 1,212).
 
