@@ -1,0 +1,51 @@
+﻿gene,position,human_res,max_locprob,evidence,tissue,mouse,mouse_cons,rat,rat_cons,cow,cow_cons,n_species_K,n_species_tested,conserved_frac
+FGA,71,K,0.0,PSM,Tendon,K,1.0,K,1.0,K,1.0,3,3,1.0
+FGA,89,K,0.0,PSM;HTP,Hypertrophic scars and surrounding normal skin tissues,K,1.0,K,1.0,R,0.71,2,3,0.667
+FGA,97,K,0.94652,PSM;HTP,Hypertrophic scars and surrounding normal skin tissues,R,0.57,K,0.71,K,0.71,2,2,1.0
+FGA,100,K,0.0,HTP,,K,0.71,K,0.86,K,0.71,3,3,1.0
+FGA,148,K,0.0,PSM,Tendon,K,0.71,K,0.71,Q,0.71,2,3,0.667
+FGA,157,K,0.0,PSM,Hypertrophic scars and surrounding normal skin tissues,S,0.71,K,0.71,K,0.86,2,3,0.667
+FGA,167,K,0.0,PSM,Hypertrophic scars and surrounding normal skin tissues,K,0.86,K,0.86,K,1.0,3,3,1.0
+FGA,195,K,0.0,HTP,,Q,0.57,K,0.71,E,0.71,1,2,0.5
+FGA,202,K,0.0,PSM;HTP,Hypertrophic scars and surrounding normal skin tissues,K,0.57,K,0.86,K,0.86,2,2,1.0
+FGA,210,K,0.0,PSM,Hypertrophic scars and surrounding normal skin tissues,K,0.86,K,1.0,I,0.71,2,3,0.667
+FGA,225,K,0.0,HTP,,K,0.57,K,0.71,K,0.71,2,2,1.0
+FGA,227,K,0.0,PSM,Tendon,S,0.71,S,0.86,S,0.43,0,2,0.0
+FGA,432,K,0.0,PSM,Hypertrophic scars and surrounding normal skin tissues,K,0.71,K,0.86,K,0.86,3,3,1.0
+FGA,437,K,0.99999,PSM,liver,K,1.0,K,1.0,K,0.86,3,3,1.0
+FGA,448,K,0.0,PSM,liver,K,1.0,K,0.86,K,0.71,3,3,1.0
+FGA,463,K,0.0,PSM,liver,K,0.86,K,0.86,K,0.71,3,3,1.0
+FGA,467,K,0.0,PSM,Tendon,K,0.71,K,0.71,K,0.57,2,2,1.0
+FGA,476,K,0.0,PSM,liver,R,0.57,R,0.71,T,0.57,0,1,0.0
+FGA,480,K,0.0,HTP,,K,0.71,K,0.86,K,0.86,3,3,1.0
+FGA,558,K,0.0,PSM,Tendon,E,0.43,E,0.29,G,0.29,0,0,
+FGA,581,K,0.0,HTP,,K,0.43,K,0.43,K,0.57,0,0,
+FGA,599,K,0.99946,PSM,Tendon,K,0.43,K,0.57,K,0.57,0,0,
+FGA,602,K,0.0,HTP,,K,0.86,K,1.0,K,0.57,2,2,1.0
+FGA,620,K,0.0,PSM,HCC tissues and paired normal adjacent tissues,K,0.57,K,0.57,Q,0.57,0,0,
+FGB,77,K,0.0,HTP,,K,0.86,K,0.71,T,0.57,2,2,1.0
+FGB,83,K,0.99271,PSM,liver,K,0.86,K,0.86,K,0.71,3,3,1.0
+FGB,163,K,0.0,HTP,,K,0.71,K,0.86,Q,0.71,2,3,0.667
+FGB,211,K,0.0,HTP,,K,1.0,K,1.0,K,1.0,3,3,1.0
+FGB,239,K,0.0,PSM,Hypertrophic scars and surrounding normal skin tissues,K,1.0,K,1.0,K,1.0,3,3,1.0
+FGB,247,K,0.0,HTP,,K,1.0,K,1.0,N,0.71,2,3,0.667
+FGB,264,K,0.0,HTP,,K,0.71,K,0.71,K,0.71,3,3,1.0
+FGB,313,K,0.0,HTP,,K,0.57,K,0.57,K,0.57,0,0,
+FGB,353,K,0.0,HTP,,K,1.0,K,1.0,T,0.71,2,3,0.667
+FGB,367,K,0.0,HTP,,K,0.71,K,0.86,K,0.86,3,3,1.0
+FGB,374,K,0.0,PSM,Hypertrophic scars and surrounding normal skin tissues,K,0.86,K,0.86,K,0.71,3,3,1.0
+FGB,426,K,0.0,PSM,Hypertrophic scars and surrounding normal skin tissues,K,1.0,K,1.0,K,1.0,3,3,1.0
+FGG,84,K,0.99999,PSM,Tendon,K,0.57,K,0.57,R,0.43,0,0,
+FGG,111,K,0.0,HTP,,K,0.71,K,0.71,N,0.43,2,2,1.0
+FGG,146,K,0.99819,PSM;HTP,Hypertrophic scars and surrounding normal skin tissues,K,0.86,K,0.71,K,0.86,3,3,1.0
+FGG,151,K,0.99984,PSM,liver,K,0.71,K,0.71,R,0.71,2,3,0.667
+FGG,153,K,0.0,HTP,,K,0.86,K,0.86,K,0.57,2,2,1.0
+FGG,166,K,0.0,HTP,,K,0.86,K,0.86,Q,0.86,2,3,0.667
+FGG,177,K,1.0,PSM;HTP,Hypertrophic scars and surrounding normal skin tissues,K,0.86,K,0.86,R,0.71,2,3,0.667
+FGG,185,K,0.99951,PSM,liver,K,1.0,K,1.0,K,0.86,3,3,1.0
+FGG,188,K,0.0,HTP,,K,0.86,K,0.86,K,0.86,3,3,1.0
+FGG,196,K,0.99882,PSM;HTP,Hypertrophic scars and surrounding normal skin tissues,R,0.86,R,0.86,R,0.86,0,3,0.0
+FGG,231,K,0.98897,PSM,Tendon,K,0.86,K,1.0,K,0.86,3,3,1.0
+FGG,232,K,0.0,PSM,,K,1.0,K,1.0,K,1.0,3,3,1.0
+FGG,292,K,0.0,HTP,,R,0.86,R,0.86,K,0.57,0,2,0.0
+FGG,299,K,0.0,PSM,liver,K,0.86,K,0.86,K,0.86,3,3,1.0

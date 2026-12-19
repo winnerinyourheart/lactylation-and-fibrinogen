@@ -1,0 +1,6 @@
+local_only/
+*.dcd
+*.chk
+*.tmp
+__pycache__/
+.DS_Store

@@ -1,0 +1,58 @@
+﻿Gene,Family,Human Kla sites,High-confidence sites (≥ 0.95)
+PROC,Anticoagulant,0,0
+PROCR,Anticoagulant,0,0
+PROS1,Anticoagulant,0,0
+PROZ,Anticoagulant,0,0
+SERPINC1,Anticoagulant,4,0
+SERPIND1,Anticoagulant,0,0
+TFPI,Anticoagulant,0,0
+THBD,Anticoagulant,0,0
+F10,Coagulation factors,0,0
+F11,Coagulation factors,0,0
+F12,Coagulation factors,0,0
+F13A1,Coagulation factors,5,0
+F13B,Coagulation factors,0,0
+F2,Coagulation factors,0,0
+F3,Coagulation factors,0,0
+F5,Coagulation factors,0,0
+F7,Coagulation factors,0,0
+F8,Coagulation factors,0,0
+F9,Coagulation factors,0,0
+KLKB1,Contact activation,0,0
+KNG1,Contact activation,9,1
+VWF,Contact activation,0,0
+FERMT3,Cytoskeleton / integrin,0,0
+ITGB1,Cytoskeleton / integrin,13,0
+TLN1,Cytoskeleton / integrin,48,0
+VCL,Cytoskeleton / integrin,34,2
+FGA,Fibrinogen,24,2
+FGB,Fibrinogen,12,1
+FGG,Fibrinogen,14,7
+PLAT,Fibrinolytic,0,0
+PLAU,Fibrinolytic,0,0
+PLAUR,Fibrinolytic,0,0
+PLG,Fibrinolytic,4,0
+SERPINE1,Fibrinolytic,1,0
+SERPINE2,Fibrinolytic,0,0
+SERPINF2,Fibrinolytic,0,0
+A2M,Other,19,1
+ANXA5,Other,11,2
+SERPINA1,Other,19,5
+PF4,Platelet granule,0,0
+PPBP,Platelet granule,0,0
+SELP,Platelet granule,0,0
+SELPLG,Platelet granule,0,0
+GP1BA,Platelet receptor,0,0
+GP1BB,Platelet receptor,0,0
+GP5,Platelet receptor,0,0
+GP6,Platelet receptor,0,0
+GP9,Platelet receptor,0,0
+ITGA2,Platelet receptor,0,0
+ITGA2B,Platelet receptor,0,0
+ITGB3,Platelet receptor,0,0
+F11R,Protease-activated receptor,0,0
+F2R,Protease-activated receptor,0,0
+F2RL1,Protease-activated receptor,0,0
+F2RL2,Protease-activated receptor,0,0
+F2RL3,Protease-activated receptor,0,0
+THBS1,Protease-activated receptor,0,0

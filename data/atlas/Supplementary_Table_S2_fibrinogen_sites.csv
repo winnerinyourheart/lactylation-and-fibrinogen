@@ -1,0 +1,51 @@
+﻿Gene,UniProt,Site,Peptide sequence,Evidence,Localisation probability,Source tissue,PubMed ID,High confidence
+FGA,P02671,K71,MKGLIDEVNQDFTNR,PSM,n.q.,Tendon,37159428,no
+FGA,P02671,K89,LKNSLFEYQK,PSM;HTP,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGA,P02671,K97,NSLFEYQKNNK,PSM;HTP,0.94652,Hypertrophic scar and adjacent normal skin,39012622,no
+FGA,P02671,K100,not reported,HTP,n.q.,not reported,not reported,no
+FGA,P02671,K148,VIEKVQHIQLLQK,PSM,n.q.,Tendon,37159428,no
+FGA,P02671,K157,VQHIQLLQKNVR,PSM,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGA,P02671,K167,AQLVDMKR,PSM,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGA,P02671,K195,not reported,HTP,n.q.,not reported,not reported,no
+FGA,P02671,K202,DYEDQQKQLEQVIAK,PSM;HTP,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGA,P02671,K210,QLEQVIAKDLLPSR,PSM,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGA,P02671,K225,not reported,HTP,n.q.,not reported,not reported,no
+FGA,P02671,K227,MKPVPDLVPGNFK,PSM,n.q.,Tendon,37159428,no
+FGA,P02671,K432,EYHTEKLVTSK,PSM,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGA,P02671,K437,LVTSKGDK,PSM,0.99999,Liver,36625413,yes
+FGA,P02671,K448,EKVTSGSTTTTR,PSM,n.q.,Liver,36625413,no
+FGA,P02671,K463,SCSKTVTK,PSM,n.q.,Liver,36625413,no
+FGA,P02671,K467,TVTKTVIGPDGHK,PSM,n.q.,Tendon,37159428,no
+FGA,P02671,K476,TVIGPDGHKEVTK,PSM,n.q.,Liver,36625413,no
+FGA,P02671,K480,not reported,HTP,n.q.,not reported,not reported,no
+FGA,P02671,K558,GSESGIFTNTK,PSM,n.q.,Tendon,37159428,no
+FGA,P02671,K581,not reported,HTP,n.q.,not reported,not reported,no
+FGA,P02671,K599,GDSTFESKSYK,PSM,0.99946,Tendon,37159428,yes
+FGA,P02671,K602,not reported,HTP,n.q.,not reported,not reported,no
+FGA,P02671,K620,MADEAGSEADHEGTHSTKR,PSM,n.q.,Hepatocellular carcinoma and adjacent normal liver,39732660,no
+FGB,P02675,K77,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K83,AAATQKK,PSM,0.99271,Liver,36625413,yes
+FGB,P02675,K163,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K211,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K239,TPCTVSCNIPVVSGKECEEIIR,PSM,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGB,P02675,K247,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K264,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K313,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K353,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K367,not reported,HTP,n.q.,not reported,not reported,no
+FGB,P02675,K374,YQISVNKYR,PSM,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGB,P02675,K426,QCSKEDGGGWWYNR,PSM,n.q.,Hypertrophic scar and adjacent normal skin,39012622,no
+FGG,P02679,K84,TSEVKQLIK,PSM,0.99999,Tendon,37159428,yes
+FGG,P02679,K111,not reported,HTP,n.q.,not reported,not reported,no
+FGG,P02679,K146,YLQEIYNSNNQKIVNLK,PSM;HTP,0.99819,Hypertrophic scar and adjacent normal skin,39012622,yes
+FGG,P02679,K151,IVNLKEK,PSM,0.99984,Liver,36625413,yes
+FGG,P02679,K153,not reported,HTP,n.q.,not reported,not reported,no
+FGG,P02679,K166,not reported,HTP,n.q.,not reported,not reported,no
+FGG,P02679,K177,DTVQIHDITGKDCQDIANK,PSM;HTP,1.00000,Hypertrophic scar and adjacent normal skin,39012622,yes
+FGG,P02679,K185,DCQDIANKGAK,PSM,0.99951,Liver,36625413,yes
+FGG,P02679,K188,not reported,HTP,n.q.,not reported,not reported,no
+FGG,P02679,K196,QSGLYFIKPLK,PSM;HTP,0.99882,Hypertrophic scar and adjacent normal skin,39012622,yes
+FGG,P02679,K231,LDGSVDFKK,PSM,0.98897,Tendon,37159428,yes
+FGG,P02679,K232,KNWIQYK,PSM,n.q.,not reported,39407253,no
+FGG,P02679,K292,not reported,HTP,n.q.,not reported,not reported,no
+FGG,P02679,K299,VGPEADKYR,PSM,n.q.,Liver,36625413,no

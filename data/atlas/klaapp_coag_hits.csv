@@ -1,0 +1,59 @@
+﻿gene,n_records,detail
+FGA,2,Fibrinogen alpha chain;Fibrinopeptide A;Fibrinogen alpha chain|Homo sapiens|24; Fibrinogen alpha chain;Fibrinopeptide A;Fibrinogen alpha chain|Mus musculus|3
+FGB,2,Fibrinogen beta chain;Fibrinopeptide B;Fibrinogen beta chain|Homo sapiens|12; Fibrinogen beta chain;Fibrinopeptide B;Fibrinogen beta chain|Mus musculus|1
+FGG,1,Fibrinogen gamma chain|Homo sapiens|14
+F2,0,
+F5,0,
+F7,0,
+F8,0,
+F9,0,
+F10,0,
+F11,0,
+F12,0,
+F13A1,2,Coagulation factor XIII A chain|Homo sapiens|5; Coagulation factor XIII A chain|Mus musculus|5
+F13B,0,
+VWF,0,
+PLG,1,"Plasminogen;Plasmin heavy chain A;Activation peptide;Angiostatin;Plasmin heavy chain A, short form;Plasmin light chain B|Homo sapiens|4"
+PLAT,0,
+PLAU,0,
+PLAUR,0,
+SERPINE1,5,Plasminogen activator inhibitor 1|Homo sapiens|1; Plasminogen activator inhibitor 1|Rattus norvegicus|2; Plasminogen activator inhibitor 1|Rattus norvegicus|3; Plasminogen activator inhibitor 1|Rattus norvegicus|2; Plasminogen activator inhibitor 1|Candida albicans|4
+SERPINE2,0,
+SERPINF2,0,
+SERPINC1,1,Antithrombin-III|Homo sapiens|4
+PROC,0,
+PROS1,0,
+THBD,0,
+PROCR,0,
+TFPI,0,
+PROZ,0,
+SERPIND1,0,
+F3,0,
+KLKB1,0,
+KNG1,1,Kininogen-1;Kininogen-1 heavy chain;T-kinin;Bradykinin;Lysyl-bradykinin;Kininogen-1 light chain;Low molecular weight growth-promoting factor|Homo sapiens|9
+F11R,0,
+GP1BA,0,
+GP1BB,0,
+GP5,0,
+GP6,0,
+GP9,0,
+ITGA2B,0,
+ITGB3,0,
+ITGA2,0,
+ITGB1,6,Integrin beta-1|Homo sapiens|13; Integrin beta-1|Mus musculus|3; Integrin beta-1|Rattus norvegicus|5; Integrin beta-1|Rattus norvegicus|4; Integrin beta-1|Candida albicans|3; Integrin beta-1|Caenorhabditis elegans|1
+SELP,0,
+SELPLG,0,
+PF4,0,
+PPBP,0,
+VCL,7,Vinculin|Homo sapiens|34; Vinculin|Mus musculus|25; Vinculin|Rattus norvegicus|29; Vinculin|Rattus norvegicus|41; Vinculin|Rattus norvegicus|29; Vinculin|Candida albicans|7; Vinculin|Cavia porcellus|3
+TLN1,6,Talin-1|Homo sapiens|48; Talin-1|Mus musculus|30; Metaxin-1|Rattus norvegicus|37; Casein kinase substrate phosphoprotein PP28 domain-containing protein|Rattus norvegicus|21; Talin 1|Phialophora macrospora|2; Talin 1|Frankliniella occidentalis|1
+FERMT3,1,Fermitin family homolog 3|Mus musculus|3
+F2R,0,
+F2RL1,0,
+F2RL2,0,
+F2RL3,0,
+ANXA5,7,Annexin A5|Homo sapiens|11; Annexin A5|Mus musculus|7; Annexin;Annexin A5|Rattus norvegicus|9; Annexin;Annexin A5|Rattus norvegicus|6; Annexin A5|Candida albicans|11; Annexin|Triticum aestivum|1; Annexin A5|Toxoplasma gondii|4
+A2M,2,Alpha-2-macroglobulin|Homo sapiens|19; Alpha-2-macroglobulin;Pregnancy zone protein|Homo sapiens|2
+THBS1,2,"Aldehyde dehydrogenase family 1 member B1, mitochondrial|Rattus norvegicus|1; Glucose-1-phosphate adenylyltransferase|Rattus norvegicus|1"
+SERPINA1,2,Alpha-1-antitrypsin;Short peptide from AAT|Homo sapiens|19; Alpha-1-antitrypsin;Short peptide from AAT;Alpha-1-antitrypsin-related protein|Homo sapiens|1
+PLG-like,0,

@@ -1,0 +1,16 @@
+﻿gene,uniprot,kla_id,protein,length,n_sites,n_PSM,n_HTP,n_both,sites,domains
+FGA,P02671,KPro000782,Fibrinogen alpha chain;Fibrinopeptide A;Fibrinogen alpha chain,866,24,18,9,3,"71,89,97,100,148,157,167,195,202,210,225,227,432,437,448,463,467,476,480,558,581,599,602,620","Alpha-chain polymerization, binding distal domain of another fibrin gamma chain:36-38; Disordered:262-429; Coiled coil:68-429"
+FGB,P02675,KPro000783,Fibrinogen beta chain;Fibrinopeptide B;Fibrinogen beta chain,491,12,4,8,0,"77,83,163,211,239,247,264,313,353,367,374,426","Disordered:44-75; Beta-chain polymerization, binding distal domain of another fibrin:45-47"
+FGG,P02679,KPro000784,Fibrinogen gamma chain,453,14,9,8,3,"84,111,146,151,153,166,177,185,188,196,231,232,292,299","Fibrinogen C-terminal:170-416; Gamma-chain polymerization, binding amino end of another fibrin alpha chain:400-422; Platelet aggregation and Staphylococcus clumping:423-437; Disordered:424-453"
+F13A1,P00488,KPro000731,Coagulation factor XIII A chain,732,5,4,2,1,"258,447,571,624,705",Disordered:1-27
+PLG,P00747,KPro000741,"Plasminogen;Plasmin heavy chain A;Activation peptide;Angiostatin;Plasmin heavy chain A, sh",810,4,2,2,0,"39,96,97,789",PAN:20-98; Kringle 1:103-181; Kringle 2:184-262; Kringle 3:275-352; Kringle 4:377-454; Kringle 5:481-560; Peptidase S1:581-597; Disordered:126-145; Disordered:396-416
+SERPINE1,P05121,KPro000843,Plasminogen activator inhibitor 1,402,1,1,0,0,177,-
+SERPINC1,P01008,KPro000745,Antithrombin-III,464,4,1,3,0,"208,268,273,382",-
+KNG1,P01042,KPro000751,Kininogen-1;Kininogen-1 heavy chain;T-kinin;Bradykinin;Lysyl-bradykinin;Kininogen-1 light ,644,9,2,7,0,"43,64,79,97,101,113,262,315,343",Cystatin kininogen-type 1:28-132; Cystatin kininogen-type 2:151-254; Cystatin kininogen-type 3:273-376; Repeat:420-449; Repeat:450-479; Repeat:480-510; O-glycosylated at one site only:120-153; Disordered:387-555
+ITGB1,P05556,KPro000863,Integrin beta-1,798,13,4,9,0,"29,93,105,134,238,438,619,654,678,692,774,794,798",Extracellular:21-396; PSI:26-76; VWFA:140-378; Disordered:75-107; CX3CL1-binding:207-213
+VCL,P18206,KPro001263,Vinculin,1134,34,13,21,0,"59,71,216,219,228,276,281,316,381,417,426,464,476,488,496,544,581,639,646,655,666,731,732,768,778,784,830,983,992,1020,1024,1034,1070,1115",1:259-369; 2:370-427; N-terminal globular head:1-427; Talin-interaction:168-208; 3 X 112 AA tandem repeats:259-427
+ANXA5,P08758,KPro000953,Annexin A5,320,11,11,0,0,"29,58,70,76,79,97,101,108,290,309,310",Annexin 1:15-86; Annexin 2:87-158; Annexin 3:170-242; Annexin 4:246-317; [IL]-x-C-x-x-[DE] motif:314-319
+A2M,P01023,KPro000748,Alpha-2-macroglobulin,1474,19,10,13,4,"135,354,375,382,531,557,567,682,820,841,896,912,934,1003,1019,1168,1176,1177,1274",Bait region:690-728; Inhibitory:704-709; Inhibitory:719-723; Inhibitory:730-735
+A2M,P20742,KPro001306,Alpha-2-macroglobulin;Pregnancy zone protein,1482,2,2,0,0,"371,378",Bait region:685-735
+SERPINA1,P01009,KPro000746,Alpha-1-antitrypsin;Short peptide from AAT,418,19,19,2,2,"153,159,160,178,179,187,192,198,217,257,258,298,314,334,352,355,359,411,418",RCL:368-392
+SERPINA1,P20848,KPro001312,Alpha-1-antitrypsin;Short peptide from AAT;Alpha-1-antitrypsin-related protein,421,1,1,0,0,421,-

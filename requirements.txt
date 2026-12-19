@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.8
+statsmodels>=0.14
+MDAnalysis>=2.11
+openmm>=8.6
+Pillow>=10

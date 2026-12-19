@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ForceField>
+  <HarmonicAngleForce>
+    <!-- 乳酰基特有组合：羰基碳 - α羟基碳 - 羟基氧。天然氨基酸无此组合，
+         取 itp 中 C10-C11-O4 的值：15 16 19 1 1.0946e+02 6.4526e+02 -->
+    <Angle type1="protein-C" type2="protein-CT" type3="protein-OH" angle="1.91042" k="645.26"/>
+  </HarmonicAngleForce>
+  <Residues>
+    <Residue name="KLA">
+      <!-- 乳酰赖氨酸 (lactyllysine)。参数来源：
+           Huang B, et al. Nat Chem Biol. 2026;22:634-648.
+           doi:10.1038/s41589-025-02107-8, Supplementary Data 1 (KLA_GMX.itp)
+           主链用 Amber ff14SB LYS 标准值；侧链 AM1-BCC；
+           整体按比例微调使残基净电荷为 0（单原子修正 < 0.02 e）。 -->
+      <Atom name="N" type="protein-N" charge="-0.3479"/>
+      <Atom name="CA" type="protein-CX" charge="-0.2400"/>
+      <Atom name="CB" type="protein-CT" charge="0.0454"/>
+      <Atom name="C" type="protein-C" charge="0.7341"/>
+      <Atom name="O" type="protein-O" charge="-0.5894"/>
+      <Atom name="CG" type="protein-CT" charge="0.0971"/>
+      <Atom name="CD" type="protein-CT" charge="-0.1666"/>
+      <Atom name="CE" type="protein-CT" charge="0.1587"/>
+      <Atom name="NZ" type="protein-N" charge="-0.6179"/>
+      <Atom name="CLA" type="protein-C" charge="0.6416"/>
+      <Atom name="CLB" type="protein-CT" charge="0.2139"/>
+      <Atom name="CLC" type="protein-CT" charge="-0.3686"/>
+      <Atom name="OLA" type="protein-O" charge="-0.6160"/>
+      <Atom name="OLB" type="protein-OH" charge="-0.8138"/>
+      <Atom name="H" type="protein-H" charge="0.2747"/>
+      <Atom name="HA" type="protein-H1" charge="0.1426"/>
+      <Atom name="HB2" type="protein-HC" charge="0.0296"/>
+      <Atom name="HB3" type="protein-HC" charge="0.0296"/>
+      <Atom name="HG2" type="protein-HC" charge="-0.0036"/>
+      <Atom name="HG3" type="protein-HC" charge="-0.0036"/>
+      <Atom name="HD2" type="protein-HC" charge="0.0459"/>
+      <Atom name="HD3" type="protein-HC" charge="0.0459"/>
+      <Atom name="HE2" type="protein-H1" charge="0.0306"/>
+      <Atom name="HE3" type="protein-H1" charge="0.0306"/>
+      <Atom name="HZ" type="protein-H" charge="0.3950"/>
+      <Atom name="HLB" type="protein-H1" charge="0.0551"/>
+      <Atom name="HLC1" type="protein-HC" charge="0.1042"/>
+      <Atom name="HLC2" type="protein-HC" charge="0.1042"/>
+      <Atom name="HLC3" type="protein-HC" charge="0.1042"/>
+      <Atom name="HLOB" type="protein-HO" charge="0.4847"/>
+      <Bond atomName1="N" atomName2="CA"/>
+      <Bond atomName1="CA" atomName2="CB"/>
+      <Bond atomName1="CA" atomName2="C"/>
+      <Bond atomName1="CA" atomName2="HA"/>
+      <Bond atomName1="CB" atomName2="CG"/>
+      <Bond atomName1="CB" atomName2="HB2"/>
+      <Bond atomName1="CB" atomName2="HB3"/>
+      <Bond atomName1="C" atomName2="O"/>
+      <Bond atomName1="CG" atomName2="CD"/>
+      <Bond atomName1="CG" atomName2="HG2"/>
+      <Bond atomName1="CG" atomName2="HG3"/>
+      <Bond atomName1="CD" atomName2="CE"/>
+      <Bond atomName1="CD" atomName2="HD2"/>
+      <Bond atomName1="CD" atomName2="HD3"/>
+      <Bond atomName1="CE" atomName2="NZ"/>
+      <Bond atomName1="CE" atomName2="HE2"/>
+      <Bond atomName1="CE" atomName2="HE3"/>
+      <Bond atomName1="NZ" atomName2="CLA"/>
+      <Bond atomName1="NZ" atomName2="HZ"/>
+      <Bond atomName1="CLA" atomName2="CLB"/>
+      <Bond atomName1="CLA" atomName2="OLA"/>
+      <Bond atomName1="CLB" atomName2="CLC"/>
+      <Bond atomName1="CLB" atomName2="OLB"/>
+      <Bond atomName1="CLB" atomName2="HLB"/>
+      <Bond atomName1="CLC" atomName2="HLC1"/>
+      <Bond atomName1="CLC" atomName2="HLC2"/>
+      <Bond atomName1="CLC" atomName2="HLC3"/>
+      <Bond atomName1="OLB" atomName2="HLOB"/>
+      <Bond atomName1="N" atomName2="H"/>
+      <ExternalBond atomName="N"/>
+      <ExternalBond atomName="C"/>
+    </Residue>
+  </Residues>
+</ForceField>

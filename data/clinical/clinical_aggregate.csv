@@ -1,0 +1,17 @@
+database,group,peak_lactate_median_mmol_L,lowest_fibrinogen_median_mg_dL,group_n,value_label
+MIMIC-IV,Q1,1.6,291,2921,median fibrinogen
+MIMIC-IV,Q2,2.4,212,2562,median fibrinogen
+MIMIC-IV,Q3,3.6,200,2543,median fibrinogen
+MIMIC-IV,Q4,7.4,181,2675,median fibrinogen
+eICU-CRD,Q1,1.2,463,304,median fibrinogen
+eICU-CRD,Q2,2.4,422,312,median fibrinogen
+eICU-CRD,Q3,4.7,352,298,median fibrinogen
+eICU-CRD,Q4,11.5,242,298,median fibrinogen
+MIMIC-IV,mortality by fibrinogen quartile Q1,,26.8,2676,percent
+MIMIC-IV,mortality by fibrinogen quartile Q2,,12.9,2675,percent
+MIMIC-IV,mortality by fibrinogen quartile Q3,,18.3,2675,percent
+MIMIC-IV,mortality by fibrinogen quartile Q4,,28.0,2675,percent
+MIMIC-IV,lactate <4 and non-low fibrinogen,,13.6,,percent
+MIMIC-IV,lactate <4 and low fibrinogen,,16.0,,percent
+MIMIC-IV,lactate >=4 and non-low fibrinogen,,37.1,,percent
+MIMIC-IV,lactate >=4 and low fibrinogen,,37.2,,percent
